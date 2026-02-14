@@ -1,0 +1,7 @@
+/**
+ * Content script styles are injected into the page.
+ * Be very specific with selectors to avoid conflicts with page styles.
+ * Consider using a unique prefix for all class names.
+ */
+
+/* This file intentionally left minimal - add styles as needed */

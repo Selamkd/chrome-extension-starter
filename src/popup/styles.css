@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * Popup-specific base styles.
+ * The width is controlled in the component via Tailwind classes.
+ */
+body {
+  margin: 0;
+  padding: 0;
+}
